@@ -5,7 +5,7 @@ console.log( multiply(1, 2, 3))
 
 
 // QUESTION 2
-const fetchCompanies = async () => {
+const fetchGeoLocations = async () => {
     try {
         const response = await fetch('https://jsonplaceholder.typicode.com/users');
         const users = await response.json();
@@ -33,7 +33,7 @@ const plotGeoData = (data) => {
     );
 };
 
-fetchCompanies().then(data => {
+fetchGeoLocations().then(data => {
     if (data) {
         plotGeoData(data);
     }
